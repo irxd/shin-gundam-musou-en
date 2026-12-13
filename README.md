@@ -16,6 +16,10 @@ engine and use the same data layout.
 
 More screenshots: [Screenshots](#screenshots).
 
+**Watch it in action:** a full mission on a real PS Vita, story scenes and battle, in English.
+
+<p align="center"><a href="https://youtu.be/aoNMe-v_cFA"><img src="https://img.youtube.com/vi/aoNMe-v_cFA/maxresdefault.jpg" width="560" alt="Video: Shin Gundam Musou PS Vita English, fan translation patch gameplay"></a></p>
+
 ## Installation
 
 You patch files from **your own copy** of the game. No game data is included.
